@@ -1,0 +1,11 @@
+{
+  "name": "shortflix-app",
+  "version": "1.0.0",
+  "description": "Netflix-style video platform for short clips",
+  "scripts": {
+    "dev:backend": "cd backend && uvicorn main:app --reload",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build": "cd frontend && npm install && npm run build",
+    "deploy": "vercel --prod"
+  }
+}
